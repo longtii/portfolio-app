@@ -1,0 +1,43 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+}
+
+.about-card {
+  background: linear-gradient(135deg, #0d8b62, #0a6f53);
+  color: white;
+  padding: 36px;
+  border-radius: 10px;
+}
+
+.about-card span {
+  font-size: 52px;
+}
+
+.about-card p {
+  line-height: 2;
+  font-weight: 600;
+}
+
+.about-points {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.about-points > div {
+  display: flex;
+  gap: 18px;
+}
+
+.point-icon {
+  width: 62px;
+  height: 62px;
+  min-width: 62px;
+  background: #e6f4ec;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,31 @@
+.career {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+}
+
+.career-item {
+  position: relative;
+  padding-top: 28px;
+  border-top: 1px solid #cfd8d3;
+}
+
+.career-item::before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  background: #0e9369;
+  border-radius: 50%;
+  position: absolute;
+  top: -7px;
+  left: 50%;
+}
+
+.career-item span {
+  color: #0e9369;
+  font-weight: 700;
+}
+
+.career-item p {
+  line-height: 1.8;
+}
